@@ -1,0 +1,21 @@
+{
+  "name": "enviador-email",
+  "version": "1.0.0",
+  "description": "Projeto Node.js para enviar e-mail usando Nodemailer",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "nodemailer",
+    "email",
+    "nodejs"
+  ],
+  "type": "module",
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "nodemailer": "^6.9.4"
+  }
+}
